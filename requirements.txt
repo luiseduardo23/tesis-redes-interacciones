@@ -1,0 +1,10 @@
+ipykernel>=6
+jupyter>=1
+matplotlib>=3.8
+networkx>=3.2
+nbconvert>=7
+numpy>=1.26
+pandas>=2.2
+prettytable>=3.10
+pyjanitor>=0.28
+pyvis>=0.3

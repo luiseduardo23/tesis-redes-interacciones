@@ -338,7 +338,7 @@ df_EW_Wiki2 = pd.DataFrame(columns=['from', 'to', 'weight'])
 for i in range(0, enlaces.shape[0]):
   for j in range(0, enlaces.shape[0]):
     if(enlaces[i,j]!=0):
-      df_EW_Wiki2 = df_EW_Wiki2.append({'from': "P"+ str(i+1), 'to': "P"+ str(j+1), 'weight':pesos[i,j]}, ignore_index=True)
+      df_EW_Wiki2 = pd.concat([df_EW_Wiki2, pd.DataFrame([{'from': "P"+ str(i+1), 'to': "P"+ str(j+1), 'weight':pesos[i,j]}])], ignore_index=True)
 
 """---
 **2.6.6.** La red que queremos modelar es una red no dirigida, un enlace que represente la interacción entre participantes {Pi,Pj} es igual a un enlace {Pj, Pi}, es por esto que sus pesos deben sumarse y tomar en cuenta un solo enlace. Esta parte se trabajará a continuación.
