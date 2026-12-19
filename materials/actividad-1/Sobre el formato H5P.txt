@@ -1,0 +1,10 @@
+H5P es una abreviatura para Paquete HTML5. 
+Le permite a los educadores crear contenido, 
+como por ejemplo presentaciones, exámenes y 
+videos interactivos.
+
+Para visualizar el contenido de estos 
+paquetes, deberas tener acceso a una plataforma
+que pueda ejecutar el contenido H5P. Esto 
+haciendo uso de los Plugins de dicha
+plataforma (Drupal, WordPress, moodle o Ilias).
